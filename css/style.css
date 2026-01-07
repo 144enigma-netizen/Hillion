@@ -748,28 +748,28 @@ input, textarea, select {
 }
 
 /* Category-specific gradients */
-.product-card[data-category="sneakers"] .product-image-placeholder {
+.product-card[data-category="soda"] .product-image-placeholder {
     background: linear-gradient(135deg, #0B1220 0%, #2EE6D6 100%);
 }
 
-.product-card[data-category="boots"] .product-image-placeholder {
-    background: linear-gradient(135deg, #8B4513 0%, #2EE6D6 100%);
-}
-
-.product-card[data-category="sandals"] .product-image-placeholder {
-    background: linear-gradient(135deg, #FF7A18 0%, #FFD700 100%);
-}
-
-.product-card[data-category="formal"] .product-image-placeholder {
-    background: linear-gradient(135deg, #0B1220 0%, #1a3a4a 100%);
-}
-
-.product-card[data-category="athletic"] .product-image-placeholder {
+.product-card[data-category="juices"] .product-image-placeholder {
     background: linear-gradient(135deg, #FF7A18 0%, #32CD32 100%);
 }
 
-.product-card[data-category="casual"] .product-image-placeholder {
+.product-card[data-category="energy"] .product-image-placeholder {
+    background: linear-gradient(135deg, #FF7A18 0%, #FFD700 100%);
+}
+
+.product-card[data-category="water"] .product-image-placeholder {
     background: linear-gradient(135deg, #87CEEB 0%, #0B1220 100%);
+}
+
+.product-card[data-category="smoothies"] .product-image-placeholder {
+    background: linear-gradient(135deg, #FF69B4 0%, #8B008B 100%);
+}
+
+.product-card[data-category="iced-tea"] .product-image-placeholder {
+    background: linear-gradient(135deg, #8B4513 0%, #2EE6D6 100%);
 }
 
 .product-badge {

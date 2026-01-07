@@ -1,5 +1,5 @@
 /**
- * Hillion Footwear Catalog Website
+ * Hillion Cool Drinks Catalog Website
  * Main JavaScript File
  */
 
@@ -7,256 +7,256 @@
 // Product Data
 // ===================================
 const products = [
-    // Sneakers Category
+    // Soda Category
     {
         id: 1,
-        name: "Hillion Classic Runner",
-        category: "sneakers",
-        description: "Our signature sneaker with a perfect blend of style and comfort. The classic design that never goes out of style.",
-        variant: "US 7-13 / EU 40-47",
-        tags: ["classic", "comfortable", "everyday"],
+        name: "Hillion Classic Cola",
+        category: "soda",
+        description: "Our signature cola with a perfect blend of sweetness and fizz. The classic taste that never gets old.",
+        variant: "250ml / 500ml / 1L / 2L",
+        tags: ["classic", "fizzy", "refreshing"],
         badge: "popular",
         dateAdded: "2024-01-15",
         popularity: 95,
-        image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400&h=300&fit=crop"
     },
     {
         id: 2,
-        name: "Hillion Street Style",
-        category: "sneakers",
-        description: "A trendy streetwear sneaker with bold colors and modern design. Perfect for making a statement.",
-        variant: "US 6-12 / EU 39-46",
-        tags: ["streetwear", "trendy", "bold"],
+        name: "Hillion Orange Fizz",
+        category: "soda",
+        description: "Refreshing orange soda with real citrus flavor. Bursting with tangy goodness.",
+        variant: "250ml / 500ml / 1L",
+        tags: ["orange", "citrus", "fizzy"],
         badge: "new",
         dateAdded: "2024-06-01",
         popularity: 88,
-        image: "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1624517452488-04869289c4ca?w=400&h=300&fit=crop"
     },
     {
         id: 3,
-        name: "Hillion Retro Wave",
-        category: "sneakers",
-        description: "Vintage-inspired sneakers with modern comfort technology. A nostalgic look with contemporary feel.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["retro", "vintage", "comfortable"],
+        name: "Hillion Lemon Lime",
+        category: "soda",
+        description: "Crisp and refreshing lemon-lime soda. Perfect for any occasion.",
+        variant: "250ml / 500ml / 1L",
+        tags: ["lemon", "lime", "crisp"],
         badge: null,
         dateAdded: "2024-02-20",
         popularity: 82,
-        image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=400&h=300&fit=crop"
     },
     {
         id: 4,
-        name: "Hillion Urban Edge",
-        category: "sneakers",
-        description: "Sleek urban sneakers designed for city life. Lightweight and stylish for all-day wear.",
-        variant: "US 6-13 / EU 39-47",
-        tags: ["urban", "lightweight", "stylish"],
+        name: "Hillion Grape Burst",
+        category: "soda",
+        description: "Sweet grape soda with an explosion of fruity flavor. A fan favorite.",
+        variant: "250ml / 500ml / 1L",
+        tags: ["grape", "sweet", "fruity"],
         badge: null,
         dateAdded: "2024-03-10",
         popularity: 75,
-        image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=300&fit=crop"
-    },
-    {
-        id: 5,
-        name: "Hillion Air Max",
-        category: "sneakers",
-        description: "Premium cushioned sneakers with air-sole technology. Maximum comfort for maximum style.",
-        variant: "US 7-13 / EU 40-47",
-        tags: ["cushioned", "premium", "air-sole"],
-        badge: "new",
-        dateAdded: "2024-07-15",
-        popularity: 90,
-        image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=400&h=300&fit=crop"
     },
     
-    // Boots Category
+    // Juices Category
     {
-        id: 6,
-        name: "Hillion Leather Boot",
-        category: "boots",
-        description: "Premium leather boots crafted for durability and style. Perfect for any occasion.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["leather", "durable", "premium"],
+        id: 5,
+        name: "Hillion Fresh Orange",
+        category: "juices",
+        description: "100% pure orange juice squeezed from fresh oranges. Natural vitamin C boost.",
+        variant: "200ml / 500ml / 1L",
+        tags: ["orange", "fresh", "vitamin-c"],
         badge: "popular",
         dateAdded: "2024-01-20",
         popularity: 92,
-        image: "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&h=300&fit=crop"
     },
     {
-        id: 7,
-        name: "Hillion Chelsea Boot",
-        category: "boots",
-        description: "Classic Chelsea boots with elastic side panels. Timeless elegance meets modern comfort.",
-        variant: "US 6-12 / EU 39-46",
-        tags: ["chelsea", "elegant", "classic"],
+        id: 6,
+        name: "Hillion Apple Delight",
+        category: "juices",
+        description: "Crisp apple juice made from handpicked apples. Naturally sweet and refreshing.",
+        variant: "200ml / 500ml / 1L",
+        tags: ["apple", "natural", "sweet"],
         badge: null,
         dateAdded: "2024-02-15",
         popularity: 85,
-        image: "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1576673442511-7e39b6545c87?w=400&h=300&fit=crop"
+    },
+    {
+        id: 7,
+        name: "Hillion Mixed Fruit",
+        category: "juices",
+        description: "A delicious blend of tropical fruits. Exotic taste in every sip.",
+        variant: "200ml / 500ml / 1L",
+        tags: ["mixed", "tropical", "exotic"],
+        badge: "new",
+        dateAdded: "2024-05-01",
+        popularity: 88,
+        image: "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=300&fit=crop"
     },
     {
         id: 8,
-        name: "Hillion Work Boot",
-        category: "boots",
-        description: "Heavy-duty work boots built for tough conditions. Safety and comfort combined.",
-        variant: "US 7-13 / EU 40-47",
-        tags: ["work", "heavy-duty", "safety"],
-        badge: null,
-        dateAdded: "2024-03-01",
-        popularity: 88,
-        image: "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=400&h=300&fit=crop"
-    },
-    {
-        id: 9,
-        name: "Hillion Hiking Boot",
-        category: "boots",
-        description: "Adventure-ready hiking boots with superior grip and ankle support. Conquer any trail.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["hiking", "outdoor", "grip"],
-        badge: "new",
-        dateAdded: "2024-08-01",
-        popularity: 80,
-        image: "https://images.unsplash.com/photo-1606890658317-7d14490b76fd?w=400&h=300&fit=crop"
-    },
-    {
-        id: 10,
-        name: "Hillion Desert Boot",
-        category: "boots",
-        description: "Lightweight desert boots perfect for casual and semi-formal occasions.",
-        variant: "US 6-12 / EU 39-46",
-        tags: ["desert", "casual", "lightweight"],
+        name: "Hillion Mango Magic",
+        category: "juices",
+        description: "Rich and creamy mango juice. The king of fruits in a bottle.",
+        variant: "200ml / 500ml / 1L",
+        tags: ["mango", "creamy", "rich"],
         badge: null,
         dateAdded: "2024-04-10",
-        popularity: 78,
-        image: "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=400&h=300&fit=crop"
+        popularity: 90,
+        image: "https://images.unsplash.com/photo-1546173159-315724a31696?w=400&h=300&fit=crop"
     },
     
-    // Sandals Category
+    // Energy Drinks Category
     {
-        id: 11,
-        name: "Hillion Beach Slide",
-        category: "sandals",
-        description: "Comfortable beach slides perfect for poolside relaxation. Easy slip-on design.",
-        variant: "US 6-12 / EU 39-46",
-        tags: ["beach", "slides", "comfortable"],
+        id: 9,
+        name: "Hillion Power Boost",
+        category: "energy",
+        description: "High-energy drink to power through your day. Maximum energy, maximum performance.",
+        variant: "250ml / 500ml",
+        tags: ["energy", "power", "boost"],
         badge: "popular",
         dateAdded: "2024-01-10",
         popularity: 94,
-        image: "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1527960471264-932f39eb5846?w=400&h=300&fit=crop"
     },
     {
-        id: 12,
-        name: "Hillion Sport Sandal",
-        category: "sandals",
-        description: "Athletic sandals with adjustable straps. Perfect for outdoor adventures.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["sport", "adjustable", "outdoor"],
+        id: 10,
+        name: "Hillion Thunder Strike",
+        category: "energy",
+        description: "Intense energy drink for extreme performance. Unleash your potential.",
+        variant: "250ml / 500ml",
+        tags: ["intense", "extreme", "performance"],
         badge: "new",
-        dateAdded: "2024-05-20",
+        dateAdded: "2024-06-20",
         popularity: 86,
-        image: "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=400&h=300&fit=crop"
+    },
+    {
+        id: 11,
+        name: "Hillion Electro Rush",
+        category: "energy",
+        description: "Electrolyte-packed energy drink. Stay charged and hydrated.",
+        variant: "250ml / 500ml",
+        tags: ["electrolyte", "hydration", "energy"],
+        badge: null,
+        dateAdded: "2024-03-15",
+        popularity: 79,
+        image: "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=400&h=300&fit=crop"
+    },
+    
+    // Water Category
+    {
+        id: 12,
+        name: "Hillion Pure Spring",
+        category: "water",
+        description: "Crystal clear spring water from natural sources. Pure hydration.",
+        variant: "500ml / 1L / 2L / 5L",
+        tags: ["spring", "pure", "natural"],
+        badge: "popular",
+        dateAdded: "2024-01-01",
+        popularity: 96,
+        image: "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&h=300&fit=crop"
     },
     {
         id: 13,
-        name: "Hillion Leather Sandal",
-        category: "sandals",
-        description: "Premium leather sandals for a sophisticated summer look. Comfort meets elegance.",
-        variant: "US 6-11 / EU 39-45",
-        tags: ["leather", "elegant", "summer"],
-        badge: null,
-        dateAdded: "2024-04-01",
-        popularity: 79,
-        image: "https://images.unsplash.com/photo-1582897085656-c636d006a246?w=400&h=300&fit=crop"
-    },
-    
-    // Formal Category
-    {
-        id: 14,
-        name: "Hillion Oxford Classic",
-        category: "formal",
-        description: "Classic Oxford shoes crafted from premium leather. The epitome of formal elegance.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["oxford", "leather", "elegant"],
+        name: "Hillion Sparkling Water",
+        category: "water",
+        description: "Refreshing sparkling water with fine bubbles. Zero calories, maximum refreshment.",
+        variant: "330ml / 500ml / 1L",
+        tags: ["sparkling", "bubbles", "zero-calorie"],
         badge: null,
         dateAdded: "2024-02-01",
         popularity: 87,
-        image: "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1559839914-17aae19cec71?w=400&h=300&fit=crop"
     },
     {
+        id: 14,
+        name: "Hillion Mineral Plus",
+        category: "water",
+        description: "Mineral-enriched water for enhanced hydration. Essential minerals in every drop.",
+        variant: "500ml / 1L / 2L",
+        tags: ["mineral", "enriched", "healthy"],
+        badge: "new",
+        dateAdded: "2024-07-01",
+        popularity: 84,
+        image: "https://images.unsplash.com/photo-1560023907-5f339617ea55?w=400&h=300&fit=crop"
+    },
+    
+    // Smoothies Category
+    {
         id: 15,
-        name: "Hillion Derby Shoe",
-        category: "formal",
-        description: "Versatile Derby shoes suitable for business and formal events. Timeless sophistication.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["derby", "business", "versatile"],
+        name: "Hillion Berry Blast",
+        category: "smoothies",
+        description: "Mixed berry smoothie packed with antioxidants. Deliciously healthy.",
+        variant: "300ml / 500ml",
+        tags: ["berry", "antioxidant", "healthy"],
         badge: "popular",
         dateAdded: "2024-01-25",
         popularity: 91,
-        image: "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&h=300&fit=crop"
+        image: "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=400&h=300&fit=crop"
     },
     {
         id: 16,
-        name: "Hillion Loafer Premium",
-        category: "formal",
-        description: "Luxurious penny loafers for the modern gentleman. Slip-on convenience with formal appeal.",
-        variant: "US 6-12 / EU 39-46",
-        tags: ["loafer", "luxury", "slip-on"],
-        badge: "new",
-        dateAdded: "2024-06-15",
-        popularity: 84,
-        image: "https://images.unsplash.com/photo-1626379953822-baec19c3accd?w=400&h=300&fit=crop"
+        name: "Hillion Tropical Paradise",
+        category: "smoothies",
+        description: "Tropical fruit smoothie with coconut. A vacation in every sip.",
+        variant: "300ml / 500ml",
+        tags: ["tropical", "coconut", "exotic"],
+        badge: null,
+        dateAdded: "2024-04-01",
+        popularity: 89,
+        image: "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=400&h=300&fit=crop"
     },
-    
-    // Athletic Category
     {
         id: 17,
-        name: "Hillion Running Pro",
-        category: "athletic",
-        description: "High-performance running shoes with advanced cushioning technology. Built for speed.",
-        variant: "US 6-13 / EU 39-47",
-        tags: ["running", "performance", "cushioned"],
-        badge: null,
-        dateAdded: "2024-01-01",
-        popularity: 93,
-        image: "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400&h=300&fit=crop"
-    },
-    {
-        id: 18,
-        name: "Hillion Training X",
-        category: "athletic",
-        description: "Cross-training shoes designed for gym workouts. Stability and flexibility combined.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["training", "gym", "stable"],
-        badge: null,
-        dateAdded: "2024-01-01",
-        popularity: 89,
-        image: "https://images.unsplash.com/photo-1539185441755-769473a23570?w=400&h=300&fit=crop"
+        name: "Hillion Green Detox",
+        category: "smoothies",
+        description: "Green vegetable smoothie for detox and wellness. Clean and refreshing.",
+        variant: "300ml / 500ml",
+        tags: ["green", "detox", "wellness"],
+        badge: "new",
+        dateAdded: "2024-08-01",
+        popularity: 80,
+        image: "https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=400&h=300&fit=crop"
     },
     
-    // Casual Category
+    // Iced Tea Category
+    {
+        id: 18,
+        name: "Hillion Classic Iced Tea",
+        category: "iced-tea",
+        description: "Traditional iced tea with a hint of lemon. Cool and refreshing.",
+        variant: "330ml / 500ml / 1L",
+        tags: ["classic", "lemon", "refreshing"],
+        badge: "popular",
+        dateAdded: "2024-01-05",
+        popularity: 93,
+        image: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop"
+    },
     {
         id: 19,
-        name: "Hillion Canvas Slip-On",
-        category: "casual",
-        description: "Relaxed canvas slip-ons perfect for everyday casual wear. Effortless style.",
-        variant: "US 6-12 / EU 39-46",
-        tags: ["canvas", "slip-on", "relaxed"],
-        badge: "new",
-        dateAdded: "2024-07-01",
-        popularity: 83,
-        image: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&h=300&fit=crop"
+        name: "Hillion Peach Iced Tea",
+        category: "iced-tea",
+        description: "Sweet peach-flavored iced tea. Summer in a bottle.",
+        variant: "330ml / 500ml / 1L",
+        tags: ["peach", "sweet", "summer"],
+        badge: null,
+        dateAdded: "2024-03-20",
+        popularity: 88,
+        image: "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=400&h=300&fit=crop"
     },
     {
         id: 20,
-        name: "Hillion Boat Shoe",
-        category: "casual",
-        description: "Classic boat shoes with non-slip soles. Perfect for weekend adventures.",
-        variant: "US 7-12 / EU 40-46",
-        tags: ["boat", "classic", "non-slip"],
-        badge: null,
-        dateAdded: "2024-05-10",
-        popularity: 76,
-        image: "https://images.unsplash.com/photo-1613987876445-fcb353cd8e27?w=400&h=300&fit=crop"
+        name: "Hillion Green Tea Ice",
+        category: "iced-tea",
+        description: "Healthy green tea served cold. Antioxidants meet refreshment.",
+        variant: "330ml / 500ml / 1L",
+        tags: ["green-tea", "healthy", "antioxidant"],
+        badge: "new",
+        dateAdded: "2024-06-15",
+        popularity: 85,
+        image: "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?w=400&h=300&fit=crop"
     }
 ];
 
@@ -559,12 +559,12 @@ function openProductModal(productId) {
     
         // Get gradient based on category
         const gradients = {
-            'sneakers': 'linear-gradient(135deg, #0B1220 0%, #2EE6D6 100%)',
-            'boots': 'linear-gradient(135deg, #8B4513 0%, #2EE6D6 100%)',
-            'sandals': 'linear-gradient(135deg, #FF7A18 0%, #FFD700 100%)',
-            'formal': 'linear-gradient(135deg, #0B1220 0%, #1a3a4a 100%)',
-            'athletic': 'linear-gradient(135deg, #FF7A18 0%, #32CD32 100%)',
-            'casual': 'linear-gradient(135deg, #87CEEB 0%, #0B1220 100%)'
+            'soda': 'linear-gradient(135deg, #0B1220 0%, #2EE6D6 100%)',
+            'juices': 'linear-gradient(135deg, #FF7A18 0%, #32CD32 100%)',
+            'energy': 'linear-gradient(135deg, #FF7A18 0%, #FFD700 100%)',
+            'water': 'linear-gradient(135deg, #87CEEB 0%, #0B1220 100%)',
+            'smoothies': 'linear-gradient(135deg, #FF69B4 0%, #8B008B 100%)',
+            'iced-tea': 'linear-gradient(135deg, #8B4513 0%, #2EE6D6 100%)'
         };
     
     // Populate modal content
